@@ -1,0 +1,6 @@
+[
+  { "name": "1-race-drift.jpg", "query": "?shot=race-drift&seed=101" },
+  { "name": "2-grid-start.jpg", "query": "?shot=grid-start&seed=102" },
+  { "name": "3-item-spin-shortcut.jpg", "query": "?shot=item-spin-shortcut&seed=103" },
+  { "name": "4-finish-cup.jpg", "query": "?shot=finish-cup&seed=104" }
+]
